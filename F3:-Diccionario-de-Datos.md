@@ -11,6 +11,6 @@
 |sexo|discrete|sexo del paciente|
 |etapa|categoric|intervalo de edad|
 |diagnostico|categoric|diagnostico del paciente|
-|atendidos|categoric|Valor sobre si el paciente fue atendido (1) o no (0)|
-|atenciones|categoric|Valor de la calidad de la atencion proveida de muy mala(7) a buena(1)|
+|atendidos|categoric|Número de pacientes atendidos por el estado|
+|atenciones|categoric|Número de atenciones realizadas al paciente independientemente del lugar dónde fueron tratados|
 
