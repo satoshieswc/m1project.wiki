@@ -10,7 +10,6 @@
 1. [Diccionario de datos](https://github.com/satoshieswc/m1project/wiki/F3:-Diccionario-de-Datos)
 
 ### Codificación
-1. Backup Archivo SQL
 1. [Codificacion en R](https://github.com/satoshieswc/m1project/wiki/F4:-Codificaci%C3%B3n-en-R)
 1. [Generar Script en R](https://github.com/satoshieswc/m1project/wiki/F4:-Generar-Script-en-R)
 
