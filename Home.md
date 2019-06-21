@@ -7,10 +7,10 @@
 1. [Propuesta de Investigación](https://github.com/waltercueva/m1-20191-g5/wiki/F1:-Resumen-de-2-papers) 
 
 ### Fase 2 : Infraestructura y Plataforma de Datos
-1. [Diagrama de Despliegue](https://github.com/waltercueva/m1-20191-g5/wiki/F2:-Diagrama-de-Despliegue)
+1. Diagrama de Despliegue
 1. [Implementación de Servicios en Cloud](https://github.com/waltercueva/m1-20191-g5/wiki/F2:-Implementaci%C3%B3n-Servicios-en-la-nube)
 1. [Script Ejecucion de Servicios](https://github.com/waltercueva/m1-20191-g5/wiki/F2:-Script-Ejecuci%C3%B3n-de-Servicios)
-1. [Entregable de Infraestructura](https://github.com/waltercueva/m1-20191-g5/wiki/F2:-Entregable-de-Infraestructura)
+1. Entregable de Infraestructura
 
 ### Fase 3 : Orígenes y Especificación de Datos
 1. [Diccionario de datos](https://github.com/waltercueva/m1-20191-g5/wiki/F3:-Diccionario-de-Datos)
