@@ -7,4 +7,4 @@
 
 
 ### DataSets
-> Enlace para descargar el Dataset : [Click aquí](https://www.datosabiertos.gob.pe/dataset/minsa-salud-mental/resource/9adb4667-c841-46ff-924c-ef1dccd3926c#{currentView:!grid})
+> Enlace para descargar el Dataset : [Click aquí](https://github.com/satoshieswc/m1project/blob/master/DAT%20SALUD%20MENTAL%20-%20MAMIS.csv)
