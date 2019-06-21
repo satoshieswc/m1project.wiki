@@ -8,7 +8,7 @@
 
 ### Fase 2 : Infraestructura y Plataforma de Datos
 1. Diagrama de Despliegue
-1. [Implementación de Servicios en Cloud](https://github.com/waltercueva/m1-20191-g5/wiki/F2:-Implementaci%C3%B3n-Servicios-en-la-nube)
+1. [Implementación de Servicios en Cloud](https://github.com/satoshieswc/m1project/wiki/F2:-Implementaci%C3%B3n-Servicios-en-la-nube)
 1. [Script Ejecucion de Servicios](https://github.com/satoshieswc/m1project/wiki/F2:-Script-Ejecuci%C3%B3n-de-Servicios)
 1. Entregable de Infraestructura
 
