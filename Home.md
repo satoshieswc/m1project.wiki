@@ -15,12 +15,7 @@
 ### Fase 3 : Orígenes y Especificación de Datos
 1. [Diccionario de datos](https://github.com/waltercueva/m1-20191-g5/wiki/F3:-Diccionario-de-Datos)
 
-### Fase 4 : Base de Datos
-1. [Creacion de Base de Datos](https://github.com/waltercueva/m1-20191-g5/wiki/F4:-Creaci%C3%B3n-Base-de-Datos)
-1. [Diagrama E-R](https://github.com/waltercueva/m1-20191-g5/wiki/F4:-Diagrama-E-R)
-1. [Generacion de Scripts](https://github.com/waltercueva/m1-20191-g5/wiki/F4:-Generaci%C3%B3n-de-scripts)
-
-### Fase 5 : Codificación
+### Fase 4 : Codificación
 1. [Backup Archivo SQL](https://github.com/waltercueva/m1-20191-g5/wiki/F5:-Backup-archivo-.sql)
 1. [Codificacion en R](https://github.com/waltercueva/m1-20191-g5/wiki/F5:-Codificaci%C3%B3n-en-R)
 1. [Generar Script en R](https://github.com/waltercueva/m1-20191-g5/wiki/F5:-Generar-Script-en-R)
