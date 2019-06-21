@@ -2,7 +2,7 @@
 
 ### Fase 1 : Gestión
 1. [Plan de Trabajo](https://github.com/waltercueva/m1-20191-g5/wiki/F1:-Plan-de-Trabajo)
-1. [Cronograma](https://github.com/waltercueva/m1-20191-g5/wiki/F1:-Cronograma)
+1. [Cronograma](https://github.com/satoshieswc/m1project/wiki/F1:-Cronograma)
 1. [Resumen de 2 papers](https://github.com/waltercueva/m1-20191-g5/wiki/F1:-Resumen-de-2-papers)
 1. [Propuesta de Investigación](https://github.com/waltercueva/m1-20191-g5/wiki/F1:-Resumen-de-2-papers) 
 
