@@ -10,7 +10,7 @@
 1. [Diccionario de datos](https://github.com/satoshieswc/m1project/wiki/F3:-Diccionario-de-Datos)
 
 ### Codificación
-1. [Codificacion en R](https://github.com/satoshieswc/m1project/wiki/F4:-Codificaci%C3%B3n-en-R)
-1. [Generar Script en R](https://github.com/satoshieswc/m1project/wiki/F4:-Generar-Script-en-R)
+1. [Codificacion en R](https://github.com/satoshieswc/m1project/wiki/Codificaci%C3%B3n-en-R)
+1. [Generar Script en R](https://github.com/satoshieswc/m1project/wiki/Generar-Script-en-R)
 
 
