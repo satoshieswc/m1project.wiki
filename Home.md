@@ -16,8 +16,8 @@
 1. [Diccionario de datos](https://github.com/waltercueva/m1-20191-g5/wiki/F3:-Diccionario-de-Datos)
 
 ### Fase 4 : Codificación
-1. [Backup Archivo SQL](https://github.com/waltercueva/m1-20191-g5/wiki/F5:-Backup-archivo-.sql)
-1. [Codificacion en R](https://github.com/waltercueva/m1-20191-g5/wiki/F5:-Codificaci%C3%B3n-en-R)
-1. [Generar Script en R](https://github.com/waltercueva/m1-20191-g5/wiki/F5:-Generar-Script-en-R)
+1. Backup Archivo SQL
+1. Codificacion en R
+1. Generar Script en R
 
 
