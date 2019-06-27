@@ -24,39 +24,39 @@
 ## Paper n.2
 ### Datos Generales
 **Titulo:** 
->Maching learning for precision psychiatry , [ Fuente ](https://arxiv.org/ftp/arxiv/papers/1705/1705.10553.pdfid=10.1371/journal.pone.0190960)
+>Optimization of Online Marketing - Sales forecasting with the application of linnear regression , [ Fuente ](https://arxiv.org/ftp/arxiv/papers/1705/1705.10553.pdfid=10.1371/journal.pone.0190960)
 
 **Autor(es):** 
 
->Prof.Danilo Bzdok, M.D., Ph.D. y Prof. Andreas	Meyer-Lindenberg,
+>Jan J. Juras,  Dr. Mark 
 
 
 **Año de publicación:** 
 >2017
 
 ### Resumen
-> El presente articulo tiene como objetivo juntas patrones complejos de comportamientos cerebrales y genes y metodos de Machine Learning.
->Combinando estas técnicas de análisis con una
-La gran cantidad de datos de los consorcios y repositorios tiene el potencial de promover una base biológica.
-Dentro de los próximos 10 a 20 años, los pacientes que ingresan podrían ser redefinidos los trastornos psiquiátricos mayores.
-Estratificado en distintos subgrupos biológicos que cruzan los límites del diagnóstico clásico.
+> El presente paper tiene como objetivo el desarrollo de un sistemas de soporte de decisiones para mejorar el rendimiento de capañas de marketing basados en modelos heuristicos.
+>El paper se basa en 2 criterios : **AIC (Criterio de Informacion Akaike)** y **BIC (Schwarz Criterio)** , por cada iteracion, ambos criterios se recalculan.
+>El sistema se basa en 90 indicadores, de los cuales 56 son indicadores de correlacion y 18 sobre la industria y economía.
 
 ---
 ## Paper n.3
 ### Datos Generales
 **Titulo:** 
-> Signal Processing and Machine Learning for Mental Health Research and Clinical Applications (Perspectives) , [Fuente](https://ieeexplore.ieee.org/abstract/document/8026204)
+> Machine Learning Models for Sales Time Series Forecasting , [Fuente](https://ieeexplore.ieee.org/abstract/document/8026204)
 
 **Autor(es):** 
 
-> Daniel Bone, Chi-Chun Lee, Theodora Chaspari, James Gibson, Shrikanth Narayanan
+> Bohdan M. Pavlyshenko
  
 
 **Año de publicación:** 
->2017
+>2018
 
 ### Resumen
-> El paper presenta el problema de identificar atributos ocultos del sistema que dan las señales del cuerpo a través del aprendizaje automático de big data. 
+> En este paper se estudia el uso de modelos de Machine Learning para pronostico de ventas. El modelo que se usa es el de regresión.
+>Para el caso de estudio, se usa el algoritmo de **Random Forest** . Como covariantes, se usan caracteristicas como: Promo, dia de la semana,dia del mes, mes.
+Para caracteristicas categoricas, se han reemplazado por variables n binario.
 
 > El sistema permite: 
 * Localizar la información que proviene de los canales de comportamiento correspondientes, como la cara, el cuerpo y la voz.
