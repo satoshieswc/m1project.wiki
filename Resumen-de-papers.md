@@ -2,8 +2,10 @@
 ### Datos Generales
 **Titulo:** 
 >Sales Forecasting using Regression and Artificial Neural Networks , [ Fuente ](https://www.researchgate.net/publication/280742365_Sales_Forecasting_Using_Regression_and_Artificial_Neural_Networks)
+
 **Autor(es):** 
 >Giang H. Nguyen , Jai Kedia, Ryan Snyder, R. Drew Pasteur, Robert Wooster, III
+
 **Año de publicación:** 
 >2013
 
