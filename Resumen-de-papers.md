@@ -1,17 +1,22 @@
 ## Paper n.1
 ### Datos Generales
 **Titulo:** 
->Behavioral Modeling for Mental Health using MachineLearning Algorithms , [ Fuente ](https://www.researchgate.net/publication/324183056_Behavioral_Modeling_for_Mental_Health_using_Machine_Learning_Algorithms)
-
+>Sales Forecasting using Regression and Artificial Neural Networks , [ Fuente ](https://www.researchgate.net/publication/280742365_Sales_Forecasting_Using_Regression_and_Artificial_Neural_Networks)
 **Autor(es):** 
-
->M. Srividya1, S. Mohanavalli y N. Bhalaji
+>Giang H. Nguyen , Jai Kedia, Ryan Snyder, R. Drew Pasteur, Robert Wooster, III
 **Año de publicación:** 
->2017
+>2013
 
 ### Resumen
-> El articulo habla de un framework de Machine Learning que recolecta data de personas entre jovenes y adultos. Las respuestas son agrupadas de acuerdo a la tipologia de su diagnostico desde estrés hasta cuadros de depresión.
-El framework se basa en el MOS (Mean Opinion Score) como metrica ademas del diagnostico, dicha data es modelada en el modelo KNN para una posterior prediccion de diagnosticos y tratamiento.
+> El objetivo del paper se basa en usar modelos de regresión y redes neuronales artificiales para poder predecir ventas. Dependiendo de factores como patrones de temporadas, registros de ventas, indicadores economicos.
+>El proceso se basa en 4 fases :
+1. Desestacionalizar el conjunto de datos
+1. Elegir los indicadores económicos pertinentes utilizando diversas técnicas estadísticas
+1. Realizar predicciones con Redes neuronales artificales
+1. Estacionalizar las predicciones
+1. Calcular los errores de las predicciones.
+> El proceso de desestacionalizar se basa en el metodo LOESS. LOESS (Ponderado local de dispersión para redondeo) es un método de regresión que **une la regresión lineal con mínimos cuadrados con la flexibidad de la regresión no lineal** ;para encontrar los patrones, eliminando casos aislados. Con este método lo que se quiere es tener a los datos agrupados por conjuntos.
+![Data aplicada con LOESS](https://raw.githubusercontent.com/satoshieswc/m1project/master/quarter1.png)
 
 ---
 ## Paper n.2
