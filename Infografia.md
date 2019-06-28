@@ -1,0 +1,1 @@
+![Infografia Proyecto](https://raw.githubusercontent.com/satoshieswc/m1project/master/infografia1.png)
