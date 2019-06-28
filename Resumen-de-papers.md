@@ -24,7 +24,7 @@
 ## Paper n.2
 ### Datos Generales
 **Titulo:** 
->Optimization of Online Marketing - Sales forecasting with the application of linnear regression , [ Fuente ](https://arxiv.org/ftp/arxiv/papers/1705/1705.10553.pdfid=10.1371/journal.pone.0190960)
+>Optimization of Online Marketing - Sales forecasting with the application of linnear regression , [ Fuente ](http://zeszytnaukowy.pl/download.php?article=1155)
 
 **Autor(es):** 
 
@@ -43,7 +43,7 @@
 ## Paper n.3
 ### Datos Generales
 **Titulo:** 
-> Machine Learning Models for Sales Time Series Forecasting , [Fuente](https://ieeexplore.ieee.org/abstract/document/8026204)
+> Machine Learning Models for Sales Time Series Forecasting , [Fuente](https://www.mdpi.com/2306-5729/4/1/15/pdf)
 
 **Autor(es):** 
 
@@ -58,28 +58,4 @@
 >Para el caso de estudio, se usa el algoritmo de **Random Forest** . Como covariantes, se usan caracteristicas como: Promo, dia de la semana,dia del mes, mes.
 Para caracteristicas categoricas, se han reemplazado por variables n binario.
 
-> El sistema permite: 
-* Localizar la información que proviene de los canales de comportamiento correspondientes, como la cara, el cuerpo y la voz.
-* Las señales se eliminan y modelan para extraer información significativa, como las palabras que se dicen y los patrones de cómo se hablan.
-*Finalmente, habiendo logrado una representación del comportamiento derivado de las señales, el aprendizaje automático se utiliza para hacer inferencias sobre estados mentales para apoyar la toma de decisiones humana o autónoma.
-
 ---
-## Paper n.4
-### Datos Generales
-**Titulo:** 
-> Contextual Predictors of Mental Health Service Use Among Children Opento Child Welfare , [ Fuente ](https://jamanetwork.com/journals/jamapsychiatry/article-abstract/482103)
-
-**Autor(es):** 
-
-> Michael S. Hurlburt PhD, Laurel K. Leslie MD, John Landsverk PhD
-
-**Año de publicación:** 
->2004
-
-### Resumen
-
-> El objetivo principal de este paper es examinar como varian los patrones de uso de servicios de salud mental entre el bienestar local del niño y las agencias de salud mental
-
-> Para este sistema se ha utilizado un conjunto de datos de 2823 de casos de niños de encuestas que incluyen varios paises.
-
-> El sistema está modelado en una red neuronal multicapa entrenada con backpropagation y simulada en una red neuronal de avance.
