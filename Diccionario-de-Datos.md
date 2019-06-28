@@ -1,4 +1,5 @@
 ### Diccionario de Datos
+24 Campos
 
 |campo| tipo|descripcion|
 |---|---|---|
